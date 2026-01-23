@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- I Give My Thank You's To AydoPlaydoh And Host And Ragmayor For Helping MetaCow -->
+
+<html>
+  <head> 
+    <title>Metacow! - Experimental Cow Mooing Site, First Of It's Kind!</title> 
+    <meta content="Metacow! - Experimental Cow Mooing Site, First Of It's Kind!" property="og:title"> 
+    <meta content="https://metacow.github.io" property="og:url"> 
+    <meta content="Metacow! - Experimental Cow Mooing Site, First Of It's Kind!" property="og:description"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta content="https://metacow.github.io/Metacow2.png" property="og:image">
+      <style>
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+body { 
+margin:auto;
+text-align: center; 
+align-content: center;
+height: 100vh;
+width: 100%;
+font-size:36px;
+color:white;
+background:url("shortername.webp") center fixed;
+        background-size:cover;
+        text-shadow: black 3px 3px 8px;
+font-family: Caveat;
+}
+#overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0);
+    z-index: 6;
+    opacity: 1;
+    transition: opacity 0.2s;
+}
+
+#cowlogo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 50px;
+  color: white;
+  transform: translate(-50%,-50%);
+  transition: all 0.1s;
+  cursor: pointer;
+  filter: drop-shadow(white 0px 0px 5px);
+  transition-behavior: allow-discrete;
+  transition:all 0.1s;
+}
+
+#cowlogo:hover { 
+  filter: drop-shadow(white 0px 0px 20px);
+          drop-shadow(white 0px 0px 5px);
+    transition:all 0.1s;
+}
+
+
+</style>
+
+  </head>
+ 
+  <body>   
+
+    <div tabindex="0" id="overlay" >
+    
+      <div tabindex="0" id="cowlogo"><img src="../metalogo.png"></div>
+    
+    </div>
+<div class="theentirepage">         
+
+  <audio id="amb" src="https://files.catbox.moe/atg8nm.mp3"></audio>
+  <audio id="METAMOOO" src="https://files.catbox.moe/xp3p3e.wav"></audio>
+    </div>
+    <script>
+     /* Lol */
+      console.log("%cI Give My Thank You's To %cAydoPlaydoh%c And %cHost%c And %cRagmayor%c For Helping MetaCow","color: white;","color: yellow; font-weight: bold;","color: white;","color: pink; font-weight: bold;","color: white;","color: red; font-weight: bold;","color: white;");
+      console.log("%cI Give My Thank You's To %cAydoPlaydoh%c And %cHost%c And %cRagmayor%c For Helping MetaCow","color: white;","color: yellow; font-weight: bold;","color: white;","color: pink; font-weight: bold;","color: white;","color: red; font-weight: bold;","color: white;");
+      console.log("%cI Give My Thank You's To %cAydoPlaydoh%c And %cHost%c And %cRagmayor%c For Helping MetaCow","color: white;","color: yellow; font-weight: bold;","color: white;","color: pink; font-weight: bold;","color: white;","color: red; font-weight: bold;","color: white;");
+      console.log("%cI Give My Thank You's To %cAydoPlaydoh%c And %cHost%c And %cRagmayor%c For Helping MetaCow","color: white;","color: yellow; font-weight: bold;","color: white;","color: pink; font-weight: bold;","color: white;","color: red; font-weight: bold;","color: white;");
+      console.log("%cI Give My Thank You's To %cAydoPlaydoh%c And %cHost%c And %cRagmayor%c For Helping MetaCow","color: white;","color: yellow; font-weight: bold;","color: white;","color: pink; font-weight: bold;","color: white;","color: red; font-weight: bold;","color: white;");
+      const cowmoo = ["moooo.mp3","mooooo.mp3","moomodern.mp3"];
+      
+      
+      var amb = document.getElementById("amb"); 
+      var moo = document.getElementById("moo"); 
+      var METAMOOO = document.getElementById("METAMOOO"); 
+      amb.load();
+      amb.play();
+      amb.volume = 0.20;
+
+      METAMOOO.volume = 0.10;
+      METAMOOO.load();
+      cowlogo.addEventListener("click", () => {
+ METAMOOO.play();
+        alert('...')
+      
+        
+      
+    });
+
+    
+      var metacow = document.getElementById("moo");   
+      function metamoo(){    
+        moo.src = cowmoo[Math.floor(Math.random() * cowmoo.length)]
+        moo.volume = 0.20;
+        moo.load();
+        
+        moo.play();
+
+      }
+    </script>
+    
+
+</body></html>
