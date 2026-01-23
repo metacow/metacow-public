@@ -236,11 +236,7 @@ cursor:pointer;
       if (document.cookie.indexOf("dead") >= 0) {
   // You know what you did.
  alert("...") 
-           location.replace(
-              document.referrer && document.referrer != location.href
-                ? document.referrer
-                : "https://metacow.github.io/evil/"
-            );
+           location.replace("https://metacow.github.io/evil/");
 }
       else {
       }
