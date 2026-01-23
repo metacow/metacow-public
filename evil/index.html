@@ -90,13 +90,14 @@ font-family: Caveat;
       var moo = document.getElementById("moo"); 
       var METAMOOO = document.getElementById("METAMOOO"); 
       amb.load();
-      amb.play();
+      
       amb.volume = 0.20;
 
       METAMOOO.volume = 0.10;
       METAMOOO.load();
       cowlogo.addEventListener("click", () => {
  METAMOOO.play();
+        amb.play();
         alert('...')
       
         
